@@ -15,8 +15,8 @@ const ApplicationForm = () => {
               <h3>Contact Information</h3>
               <p className="contact-email">
                 <strong>Email:</strong>{' '}
-                <a href="mailto:jose.santos31525@gmail.com" className="email-link">
-                jose.santos31525@gmail.com
+                <a href="mailto:johnseba0915@gmail.com" className="email-link">
+                johnseba0915@gmail.com
                 </a>
               </p>
               <p className="contact-subject">
@@ -46,7 +46,7 @@ const ApplicationForm = () => {
           <div className="application-info">
             <h3>Application Process</h3>
             <ol>
-              <li>Email us at <strong>jose.santos31525@gmail.com</strong> with subject line "Laptop Hosting Partner Inquiry"</li>
+              <li>Email us at <strong>johnseba0915@gmail.com</strong> with subject line "Laptop Hosting Partner Inquiry"</li>
               <li>We'll respond within 24-48 hours to schedule a brief introductory call</li>
               <li>After mutual agreement, we'll send setup instructions and partnership documentation</li>
               <li>Complete laptop setup (with our support) and begin earning within days</li>
