@@ -1,0 +1,133 @@
+.security-trust {
+  background: var(--bg-light);
+}
+
+.security-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin: 3rem 0;
+}
+
+.security-card {
+  background-color: var(--bg-white);
+  padding: 3rem;
+  border-radius: var(--radius-lg);
+  border-left: 4px solid var(--primary-color);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid var(--border-color);
+  border-left-width: 4px;
+}
+
+.security-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-left-width: 6px;
+}
+
+.security-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.1));
+}
+
+.security-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--text-dark);
+}
+
+.security-description {
+  color: var(--text-gray);
+  line-height: 1.8;
+}
+
+.legitimacy-section {
+  background-color: var(--bg-light);
+  padding: 4rem;
+  border-radius: var(--radius-xl);
+  margin-top: 5rem;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.security-visual {
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.security-image {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  object-fit: cover;
+}
+
+.legitimacy-section h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--text-dark);
+  text-align: center;
+}
+
+.legitimacy-intro {
+  font-size: 1.1rem;
+  color: var(--text-gray);
+  text-align: center;
+  margin-bottom: 2rem;
+  line-height: 1.8;
+}
+
+.legitimacy-list {
+  list-style: none;
+  padding: 0;
+  max-width: 800px;
+  margin: 0 auto 2rem;
+}
+
+.legitimacy-list li {
+  padding: 1rem 0;
+  padding-left: 2rem;
+  position: relative;
+  color: var(--text-gray);
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.legitimacy-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--secondary-color);
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.legitimacy-note {
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--text-dark);
+  font-style: italic;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .security-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .legitimacy-section {
+    padding: 2rem;
+  }
+
+  .security-image {
+    max-width: 100%;
+  }
+}
+

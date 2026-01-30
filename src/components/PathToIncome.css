@@ -1,0 +1,23 @@
+.path-to-income {
+  background: var(--bg-light);
+  position: relative;
+}
+
+.path-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.path-content p {
+  font-size: 1.1rem;
+  line-height: 1.9;
+  color: var(--text-gray);
+  margin-bottom: 1.5rem;
+}
+
+.path-intro {
+  font-size: 1.2rem !important;
+  font-weight: 500;
+  color: var(--text-dark) !important;
+}
+

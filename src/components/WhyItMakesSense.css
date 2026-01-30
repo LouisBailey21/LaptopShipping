@@ -1,0 +1,123 @@
+.why-it-makes-sense {
+  background: var(--bg-light);
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin: 3rem 0;
+}
+
+.benefit-card {
+  background-color: var(--bg-white);
+  padding: 3rem;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid var(--border-color);
+}
+
+.benefit-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--secondary-color);
+}
+
+.benefit-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.1));
+}
+
+.benefit-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--primary-color);
+}
+
+.benefit-description {
+  color: var(--text-gray);
+  line-height: 1.8;
+}
+
+.testimonial {
+  background-color: var(--bg-white);
+  padding: 4rem;
+  border-radius: var(--radius-xl);
+  margin-top: 5rem;
+  text-align: center;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-md);
+  position: relative;
+}
+
+.testimonial-image {
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.testimonial-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--secondary-color);
+  box-shadow: var(--shadow-md);
+}
+
+.testimonial blockquote {
+  font-size: 1.3rem;
+  font-style: italic;
+  color: var(--text-dark);
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  quotes: '"' '"' "'" "'";
+}
+
+.testimonial blockquote::before {
+  content: open-quote;
+  font-size: 3rem;
+  color: var(--secondary-color);
+  line-height: 0;
+  vertical-align: -0.4em;
+  margin-right: 0.25em;
+}
+
+.testimonial blockquote::after {
+  content: close-quote;
+  font-size: 3rem;
+  color: var(--secondary-color);
+  line-height: 0;
+  vertical-align: -0.4em;
+  margin-left: 0.25em;
+}
+
+.testimonial cite {
+  font-size: 1.1rem;
+  color: var(--text-gray);
+  font-style: normal;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonial {
+    padding: 2rem;
+  }
+
+  .testimonial blockquote {
+    font-size: 1.1rem;
+  }
+
+  .testimonial-avatar {
+    width: 100px;
+    height: 100px;
+  }
+}
+

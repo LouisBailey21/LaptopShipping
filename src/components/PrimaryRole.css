@@ -1,0 +1,156 @@
+.primary-role {
+  background: var(--bg-light);
+  position: relative;
+}
+
+.role-image-container {
+  margin: 3rem 0 4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.role-setup-image {
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  object-fit: cover;
+}
+
+.steps-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin: 4rem 0;
+}
+
+.step-card {
+  background: var(--bg-white);
+  padding: 3rem;
+  border-radius: var(--radius-lg);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+}
+
+.step-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: var(--bg-gradient);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.step-card:hover::before {
+  transform: scaleX(1);
+}
+
+.step-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-color);
+}
+
+.step-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.step-number {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--primary-color);
+  opacity: 0.15;
+  line-height: 1;
+}
+
+.step-icon {
+  font-size: 2.5rem;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.1));
+}
+
+.step-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--text-dark);
+}
+
+.step-description {
+  color: var(--text-gray);
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.role-explanation {
+  max-width: 1000px;
+  margin: 6rem auto 0;
+  padding: 4rem;
+  background: var(--bg-white);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  gap: 3rem;
+  align-items: flex-start;
+  border: 1px solid var(--border-color);
+}
+
+.explanation-icon {
+  font-size: 4rem;
+  flex-shrink: 0;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.1));
+}
+
+.explanation-content {
+  flex: 1;
+}
+
+.explanation-content p {
+  font-size: 1.15rem;
+  line-height: 1.9;
+  color: var(--text-gray);
+  margin-bottom: 1.5rem;
+}
+
+.explanation-content p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .role-image-container {
+    margin: 2rem 0 3rem;
+  }
+
+  .role-setup-image {
+    max-width: 100%;
+  }
+
+  .steps-container {
+    grid-template-columns: 1fr;
+  }
+
+  .step-card {
+    padding: 2rem;
+  }
+
+  .role-explanation {
+    flex-direction: column;
+    padding: 2rem;
+    text-align: center;
+  }
+
+  .explanation-icon {
+    font-size: 3rem;
+  }
+}
+
